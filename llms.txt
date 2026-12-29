@@ -1,0 +1,235 @@
+# Hesse Pizzaria
+
+> Pizzaria na Av. São Miguel, 5518, Jardim Cotinha, Zona Leste de São Paulo. Pedidos pelo WhatsApp, telefone, cardápio online e iFood.
+
+- Endereço: Av. São Miguel, 5518, Jardim Cotinha, São Paulo, SP, CEP 03870-100
+- WhatsApp e telefone: (11) 3756-0289
+- Horário: domingo a quinta, 18h às 24h. Sexta e sábado, 18h às 00h45.
+- Pagamento: Pix, cartão ou dinheiro
+- Cardápio online: https://pedido.anota.ai/loja/hesse-pizzaria-1
+- Instagram: https://www.instagram.com/hessepizzaria/
+
+## Cardápio e preços
+
+Pizza: Padrão a partir de R$ 39,99, Broto a partir de R$ 30,99. Até 2 sabores. O preço final depende do sabor. Sabores: Calabresa, Mussarela, Portuguesa, Frango com Catupiry e outros no cardápio online.
+Acréscimos: Tomate R$ 5,00, Cebola R$ 5,00, Bacon R$ 7,00, Cheddar R$ 10,00, Catupiry R$ 12,00.
+
+### Promoções
+- Pizza meia mussarela, meia calabresa + Guaraná Antarctica 1 L: R$ 44,99. Calabresa fatiada com cebola.
+- Pizza meia mussarela, meia calabresa + Coca-Cola 1 L: R$ 49,99. Calabresa fatiada com cebola.
+- Pizza de frango com Catupiry + Guaraná Antarctica 1 L: R$ 55,99
+- Pizza portuguesa + Guaraná Antarctica 1 L: R$ 55,99
+
+### Esfihas, as de todo dia
+- Carne: R$ 2,49
+- Calabresa: R$ 2,49. Moída.
+- Frango: R$ 2,49. Temperado.
+- Queijo: R$ 2,99. Tipo mussarela.
+- Calabresa fatiada: R$ 3,50. Com cebola.
+- Carne com queijo: R$ 5,99
+- Calabresa com mussarela: R$ 5,99
+- Frango com Catupiry: R$ 5,99
+
+### Esfihas, queijo
+- Catupiry: R$ 5,99
+- Dois queijos: R$ 5,99. Catupiry e mussarela.
+- Três queijos: R$ 6,00. Mussarela, Catupiry e parmesão.
+- Quatro queijos: R$ 6,99. Mussarela, provolone, Catupiry e parmesão.
+- Marguerita: R$ 6,00. Mussarela, manjericão, tomate e parmesão.
+- Napolitana: R$ 6,00. Mussarela, rodelas de tomate e parmesão.
+- Alho: R$ 6,00. Mussarela, rodelas de tomate e alho frito.
+- Pomodoro: R$ 6,00. Alho, azeitonas sem caroço, tomate e mussarela.
+- Milho: R$ 5,99. Coberto com mussarela.
+- Chips: R$ 5,99. Mussarela coberta com batata palha.
+
+### Esfihas, calabresa e bacon
+- Calabresa com Catupiry: R$ 6,00. Fatiada.
+- Toscana: R$ 6,00. Calabresa moída coberta com mussarela.
+- Baiana: R$ 5,99. Calabresa moída, cebola, ovos e pimenta.
+- Baiacatu: R$ 6,00. Calabresa moída, pimenta e Catupiry.
+- Ação: R$ 6,00. Calabresa, bacon, Catupiry e mussarela.
+- Diretoria: R$ 6,00. Calabresa, champignon, bacon e mussarela.
+- À moda: R$ 7,00. Calabresa, palmito, bacon, cebola e mussarela.
+- Maravilha: R$ 7,00. Calabresa, palmito, ervilha, cebola, mussarela e alho.
+- Erótica com Catupiry: R$ 7,99. Calabresa, palmito, pepperoni, ovos e Catupiry.
+- Erótica com cheddar: R$ 7,00. Calabresa, palmito, pepperoni, ovos e cheddar.
+- Pepperoni: R$ 6,99. Salame tipo pepperoni, mussarela e cebola.
+- Bacon: R$ 5,99. Fatias de bacon, mussarela e parmesão.
+- Bacon especial: R$ 6,00. Mussarela, bacon, parmesão, Catupiry e cebola.
+- Alemã: R$ 6,00. Fatias de bacon, mussarela e rodelas de cebola.
+- Siciliana: R$ 6,00. Champignon, bacon e mussarela.
+
+### Esfihas, frango e carne
+- Caipira: R$ 5,99. Frango, milho e mussarela.
+- Caipira 2: R$ 5,99
+- Caprichosa: R$ 6,00. Frango, mussarela e Catupiry.
+- Dona Ana: R$ 6,00. Frango, palmito, mussarela e bacon.
+- Forneiro: R$ 6,00. Frango, palmito, bacon, cebola e Catupiry.
+- Tudo de bom: R$ 7,00. Frango, bacon, palmito, champignon e mussarela.
+- Francheddar: R$ 7,00. Frango desfiado, Catupiry, cheddar e bacon.
+- Portuguesa especial: R$ 6,99. Frango, ovos, cebola e mussarela.
+- Carne seca: R$ 7,99. Refogada, com cebola e mussarela.
+- Carne seca com Catupiry: R$ 6,99
+- Lasanha: R$ 6,00. Presunto, mussarela, rodelas de tomate e carne moída.
+
+### Esfihas, presunto, lombo, peru e outras
+- Bauru: R$ 5,99. Presunto, mussarela e rodelas de tomate.
+- Portuguesa: R$ 5,99. Presunto, ovos, cebola e mussarela.
+- Portuguesa 2: R$ 7,99. Presunto, ervilha, cebola, ovo, palmito e mussarela.
+- Especial: R$ 6,00. Presunto, palmito, bacon e mussarela.
+- Francesa: R$ 7,99. Presunto, mussarela, Catupiry e ovos.
+- Ti ti ti: R$ 7,00. Presunto, Catupiry, mussarela e parmesão.
+- Veneza: R$ 7,00. Presunto, bacon, champignon, milho e Catupiry.
+- Lombo: R$ 6,00. Defumado, com rodelas de cebola.
+- Lombo especial: R$ 7,00. Lombo defumado, mussarela e tomate.
+- Motoboy: R$ 6,99. Peito de peru, mussarela e bacon.
+- Infantil: R$ 6,99. Peito de peru, palmito, ervilha, milho e mussarela.
+- À moda do pizzaiolo: R$ 6,99. Peito de peru, milho, palmito, mussarela e Catupiry.
+- Qualquer uma: R$ 6,00. Peito de peru, mussarela e batata palha.
+- Eloá: R$ 6,99
+
+### Esfihas, atum e camarão
+- Atum: R$ 6,99. Com rodelas de cebola.
+- Atum com mussarela: R$ 6,99
+- Atum com Catupiry: R$ 6,99
+- Atum à peruana: R$ 7,00. Atum, ovo, cebola, tomate, Catupiry, mussarela e bacon.
+- Peruana: R$ 6,99. Atum, ovos e cebola, coberta com mussarela.
+- Americana: R$ 6,99. Atum, palmito, ervilha, cebola e mussarela.
+- Havaiana: R$ 6,99. Atum e palmito, coberta com Catupiry.
+- Nacional: R$ 6,99. Atum, ovos, palmito, camarão e mussarela.
+- Camarão com Catupiry: R$ 7,99
+
+### Esfihas, verduras e legumes
+- Escarola: R$ 5,99. Temperada, com bacon, coberta com mussarela.
+- Light: R$ 7,99. Escarola temperada, palmito, milho, mussarela e mussarela de búfala.
+- Brócolis: R$ 6,00. Refogado, com Catupiry e mussarela.
+- Brócolis 2: R$ 6,00. Brócolis refogado, palmito, mussarela e bacon.
+- Palmito com mussarela: R$ 5,99
+- Palmito com Catupiry: R$ 6,00
+- Champignon: R$ 6,00. Com mussarela e Catupiry.
+- Aventura: R$ 6,00. Palmito, milho, mussarela e champignon.
+- Rúcula: R$ 7,00. Mussarela de búfala, rúcula e tomate seco.
+- Tomate seco: R$ 6,99. Com mussarela de búfala.
+
+### Esfihas, doces
+- Chocolate: R$ 5,99. Ao leite.
+- Brigadeiro: R$ 7,00. Chocolate com granulado.
+- Confeitos: R$ 5,99. Chocolate com confeitos coloridos.
+- Prestígio: R$ 5,99. Chocolate coberto com coco ralado.
+- Floresta Negra: R$ 7,00. Chocolate, leite condensado, granulado e coco.
+- Ouro Branco: R$ 7,00. Chocolate com o bombom picado.
+- Sonho de Valsa: R$ 7,00. Chocolate ao leite com o bombom.
+- Kit Kat: R$ 7,99. Chocolate ao leite com Kit Kat em pedaços.
+- Dueto: R$ 7,00. Chocolate branco com chocolate ao leite.
+- Chocolate com abacaxi: R$ 7,99. Abacaxi em calda.
+- Choconana: R$ 7,00. Chocolate, canela e banana.
+- Banana flambada: R$ 7,99. Massa macia, chocolate branco gratinado e canela.
+- Romeu e Julieta: R$ 6,00. Mussarela com goiabada.
+- Doce de leite: R$ 6,99. Com coco ralado.
+- Paçoca: R$ 6,99
+
+### Combos de esfiha
+- Combo Solteiro: R$ 21,99. 2 esfihas de carne, 2 de calabresa moída, 1 de queijo e 1 Coca-Cola lata 350 ml.
+- Combo 1: R$ 26,99. 5 esfihas de carne e 5 de queijo.
+- Combo 2: R$ 26,99. 5 esfihas de carne e 5 de calabresa.
+- Combo Família: R$ 89,99. 10 esfihas de carne, 10 de queijo, 10 de calabresa moída e 1 Sukita Laranja 2 L.
+
+### Fogazzas
+- Mussarela: R$ 23,99
+- Dois queijos: R$ 23,99. Catupiry e mussarela.
+- Três queijos: R$ 24,99. Mussarela, parmesão e Catupiry.
+- Quatro queijos: R$ 28,99. Mussarela, requeijão, parmesão e provolone.
+- Cinco queijos: R$ 28,99
+- Napolitana: R$ 23,99. Mussarela, tomate e parmesão.
+- Bauru: R$ 23,99. Presunto, mussarela e tomate.
+- Ti ti ti: R$ 24,99. Presunto, mussarela, Catupiry e parmesão.
+- Portuguesa: R$ 26,99. Presunto, ovo, cebola e mussarela.
+- Brasileira: R$ 28,99. Presunto, ovo, cebola, ervilha, palmito, Catupiry, mussarela e bacon.
+- Toscana: R$ 23,99. Calabresa moída e mussarela.
+- Ação: R$ 24,99. Calabresa, bacon, Catupiry e mussarela.
+- Bacon: R$ 23,99. Bacon, mussarela e parmesão.
+- Frango com Catupiry: R$ 24,99
+- Cheddar, bacon e frango: R$ 25,99
+- Brócolis 2: R$ 24,99. Brócolis, palmito, mussarela e bacon.
+- Atum 2: R$ 28,99. Atum com mussarela ou Catupiry. Diga qual nas observações.
+- Camarão: R$ 32,99. Camarão ao molho e mussarela.
+
+### Calzones
+- Mussarela: R$ 39,99. Mussarela e orégano.
+- Dois queijos: R$ 39,99. Mussarela e Catupiry.
+- Quatro queijos: R$ 44,99
+- Calabresa: R$ 39,99. Calabresa e cebola.
+- Bacon: R$ 39,99. Mussarela, bacon e parmesão.
+- Ação: R$ 42,99. Calabresa fatiada, Catupiry, mussarela e bacon.
+- Frango com Catupiry: R$ 42,99
+- Portuguesa: R$ 43,99. Presunto, ovo, cebola e mussarela.
+- Atum: R$ 45,99. Atum e cebola.
+- Atum com Catupiry: R$ 46,99
+- Atum 2: R$ 46,99. Atum e mussarela.
+- Atum à peruana: R$ 48,99. Atum, tomate, cebola, Catupiry, ovo, mussarela e bacon.
+
+### Bebidas, lata 350 ml
+- Coca-Cola lata: R$ 7,00
+- Fanta Laranja lata: R$ 7,00
+- Fanta Uva lata: R$ 7,00
+- Tônica Schweppes lata: R$ 7,00
+
+### Bebidas, 1 litro
+- Coca-Cola 1 L: R$ 12,00
+- Coca-Cola Zero 1 L: R$ 12,00
+- Guaraná Antarctica 1 L: R$ 10,00
+- Del Valle Uva 1 L: R$ 12,00
+- Del Valle Laranja 1 L: R$ 12,00
+
+### Bebidas, 2 litros ou mais
+- Coca-Cola 2,5 L: R$ 19,99
+- Guaraná Antarctica 2 L: R$ 17,99
+- Fanta Guaraná 2 L: R$ 17,99
+- Sprite 2 L: R$ 17,99
+- Soda Antarctica 2 L: R$ 17,99
+- Convenção Guaraná 2 L: R$ 12,00
+- Sukita Tubaína 2 L: R$ 12,00
+- Sukita Uva 2 L: R$ 12,00
+- Dolly Guaraná 2 L: R$ 10,00
+- Tiss Guaraná: R$ 10,00
+- Tiss Tubaína: R$ 10,00
+
+### Bebidas, água e outros
+- Água sem gás 350 ml: R$ 4,00
+- Água com gás 510 ml: R$ 4,00
+- H2OH!: R$ 8,00
+- Guaraviton açaí 500 ml: R$ 6,50
+- Energético Vibe melancia: R$ 12,00
+
+### Bebidas, cerveja
+- Império 269 ml: R$ 6,00
+- Heineken 269 ml: R$ 7,00
+- Heineken lata 350 ml: R$ 10,00
+- Skol lata 350 ml: R$ 7,00
+- Bamboa puro malte long neck: R$ 10,00
+
+### Bebidas, ice, gin e vinho
+- 51 Ice Limão 275 ml: R$ 10,00
+- 51 Ice Maracujá 275 ml: R$ 10,00
+- Leonoff Ice Tropical 275 ml: R$ 9,00
+- Gin Intencion melancia: R$ 24,99
+- Vinho Pérgola 1 L: R$ 35,99
+
+## Páginas
+
+- [A Hesse, na Av. São Miguel](https://heitorluis003-sys.github.io/hesse-pizzaria/sobre/): A Hesse Pizzaria fica na Av. São Miguel, 5518, no Jardim Cotinha, Zona Leste de São Paulo. Abre todo dia às 18h e atende pelo WhatsApp e iFood.
+- [Delivery de pizza](https://heitorluis003-sys.github.io/hesse-pizzaria/delivery/): Peça pizza em casa com a Hesse, na Av. São Miguel, 5518. Mande o endereço pelo WhatsApp (11) 3756-0289 e receba a confirmação da taxa e do prazo.
+- [Esfiha](https://heitorluis003-sys.github.io/hesse-pizzaria/esfiha/): Esfiha de carne, calabresa e frango por R$ 2,49 e queijo por R$ 2,99. São mais de 90 sabores. Veja os preços e os combos da Hesse Pizzaria.
+- [Pedido pelo WhatsApp](https://heitorluis003-sys.github.io/hesse-pizzaria/pedido-pelo-whatsapp/): O WhatsApp da Hesse Pizzaria é (11) 3756-0289. Veja o que mandar na mensagem ou monte o pedido no site e envie pronto.
+- [Pizza até 00h45](https://heitorluis003-sys.github.io/hesse-pizzaria/pizza-ate-meia-noite-e-45/): Sexta e sábado a Hesse Pizzaria atende até 00h45 na Av. São Miguel, 5518. De domingo a quinta, até meia-noite.
+- [Pedido com problema](https://heitorluis003-sys.github.io/hesse-pizzaria/garantia/): Pizza errada, fria ou que não chegou: como avisar a Hesse Pizzaria e o que o Código de Defesa do Consumidor garante.
+- [Termos de uso](https://heitorluis003-sys.github.io/hesse-pizzaria/termos/): Como funcionam o site e os pedidos da Hesse Pizzaria: confirmação, preços, imagens e cancelamento.
+- [Privacidade e cookies](https://heitorluis003-sys.github.io/hesse-pizzaria/privacidade/): O que o site da Hesse Pizzaria guarda, onde guarda e como apagar. O pedido fica no seu aparelho até você enviar pelo WhatsApp.
+
+## Blog
+
+- [Quantas pizzas pedir para a turma](https://heitorluis003-sys.github.io/hesse-pizzaria/blog/quantas-pizzas-pedir/): Calcule quantas pizzas pedir: três pedaços por adulto, dois por criança, oito pedaços por pizza grande. Com calculadora e tabela.
+- [Como esquentar a pizza de ontem na frigideira](https://heitorluis003-sys.github.io/hesse-pizzaria/blog/esquentar-pizza-no-dia-seguinte/): Esquente pizza amanhecida na frigideira: fogo baixo, algumas gotas de água e tampa. Passo a passo e como guardar na geladeira.
+- [Calabresa leva queijo? Depende de quem pede](https://heitorluis003-sys.github.io/hesse-pizzaria/blog/calabresa-leva-queijo/): A pizza de calabresa tradicional de São Paulo vai sem mussarela, só com molho, calabresa e cebola. Saiba o que perguntar antes de pedir.
+- [Meia a meia: metades que combinam e as que brigam](https://heitorluis003-sys.github.io/hesse-pizzaria/blog/meia-a-meia-que-combina/): Como escolher os dois sabores da pizza meia a meia: combine recheios de peso parecido e evite pôr metade molhada com metade seca.
+- [O endereço que o motoboy acha de primeira](https://heitorluis003-sys.github.io/hesse-pizzaria/blog/endereco-que-o-motoboy-acha/): O que pôr no endereço para a pizza chegar rápido: número, referência que se vê à noite, portaria e telefone por perto.

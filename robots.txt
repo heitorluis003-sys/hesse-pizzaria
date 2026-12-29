@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heitorluis003-sys.github.io/hesse-pizzaria/sitemap.xml
