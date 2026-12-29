@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hesse-pizzaria.netlify.app/sitemap.xml
